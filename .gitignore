@@ -13,3 +13,6 @@ __pycache__/
 
 # GitHub
 .gitkeep
+
+# DB connection
+.env

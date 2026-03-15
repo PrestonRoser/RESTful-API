@@ -1,0 +1,5 @@
+# pip install requirments.txt -> installs FastAPI and SQLAlchemy
+fastapi[standard]
+sqlalchemy
+psycopg2-binary
+python-dotenv
