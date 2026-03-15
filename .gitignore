@@ -1,0 +1,15 @@
+# Ignore MacOS files
+.DS_Store
+
+# Python Files
+__pycache__/
+*.pyc
+
+# Venv
+.venv/
+
+# VS Code
+.vscode/
+
+# GitHub
+.gitkeep
